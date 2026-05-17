@@ -1,0 +1,21 @@
+label{
+    font-size: 30px;
+}
+
+input[type="radio"]{
+    transform: scale(1.8);
+}
+
+input[type="button"]{
+    padding: 8px 16px;
+    font-size: 20px;
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+button[type="button"]{
+    padding: 8px 16px;
+    font-size: 20px;
+    border-radius: 50px;
+    cursor: pointer;
+}

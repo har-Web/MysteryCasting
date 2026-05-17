@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex,nofollow">
+  <script src="../Image.js" defer></script>
+  <script src="CreateCharacter.js" defer></script>
+  <link rel="stylesheet" href="../CharacterRelatedSettings(Image).css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/localforage/1.10.0/localforage.min.js"></script>
+  <title>キャラクター追加</title>
+</head>
+
+<body>
+  <form id="form">
+    <p>アイコン<br>
+      <img id="previewIcon" width="300"><br>
+      <input type="file" id="Iconid" accept="image/*"><br>
+      ※画像比率は5:3を推奨します。例：1200x720
+
+    <p>キャラクター名<br>
+      <textarea type="text" id="CharacterName" maxlength="20"></textarea>
+    </p>
+
+    <p>キャラクター説明<br>
+      <textarea type="text" id="CharacterDescription" maxlength="45"></textarea>
+    </p>
+
+    <p>価格<br>
+      <input type="number" id="CharacterPrice">
+    </p>
+
+    <button type="button" onclick="location.href='../index.html'">キャンセル</button>&nbsp;&nbsp;
+    <input id="save" type="button" class="btn"
+      value="作成" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <input id="erase" type="button" class="btn" value="削除" /><br />
+
+    <br>
+    ※追加済メニューを変更したいときは、該当メニューのアイコンをクリック
+
+  </form>
+
+
+
+</body>
+
+</html>

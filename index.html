@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=1100">
+    <link rel="stylesheet" href="index.css">
+    <link id="ThemeData" rel="stylesheet" href="MenuTheme/index(Pink1).css">
+    <link rel="stylesheet" href="AdminButton.css">
+    <script src="Image.js" defer></script>
+    <script src="index.js" defer></script>
+    <script src="Ounput(JPEG).js" defer></script>
+    <script src="Ounput(PNG).js" defer></script>
+    <script src="Ounput(WEBP).js" defer></script>
+    <script src="AllReset.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/localforage/1.10.0/localforage.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <title>架空コラボカフェ</title>
+</head>
+
+<body>
+    <div class="menuAll">
+        <div class="AllBotann">
+            <h2>🍰メニュー追加</h2>
+            <button class="btn" onclick="location.href='../CreateMenu(Sweets)/CreateMenu(Sweets).html'">スイーツ</button>
+            <button class="btn" onclick="location.href='../CreateMenu(Drinks)/CreateMenu(Drinks).html'">ドリンク</button>
+            <button class="btn" onclick="location.href='../CreateMenu(Foods)/CreateMenu(Foods).html'">フード</button>
+            <button class="btn" onclick="location.href='../CreateMenu(Goods)/CreateMenu(Goods).html'">グッズ</button><br>
+            <h2>🎀デザイン変更</h2>
+            <button class="btn" onclick="location.href='../ChangeTheme/ChangeTheme.html'">テーマ</button>
+            <button class="btn" onclick="location.href='../SetTopRibbon/SetTopRibbon.html'">トップリボン</button>
+            <button class="btn" onclick="location.href='../ChangeEffect/ChangeEffect.html'">エフェクト</button>
+            <button class="btn" onclick="location.href='../ChangeLaceFrame/ChangeLaceFrame.html'">背景レース</button><br>
+            <h2>🎨キャラクター関連設定</h2>
+            <button class="btn" onclick="location.href='../CreateTitleLogo/CreateTitleLogo.html'">タイトルロゴ</button>
+            <button class="btn" onclick="location.href='../CreateCharacter/CreateCharacter.html'">キャラクター</button>
+            <button class="btn" onclick="location.href='../CreateFreeImage/CreateFreeImage.html'">任意画像</button>
+            <h2>🌟その他</h2>
+            <button class="btn" id="printJPEG">JPEG出力</button>
+            <button class="btn" id="printPNG">PNG出力</button>
+            <button class="btn" id="printWEBP">WEBP出力</button>
+            <button class="btn" id="AllReset">全データ削除</button>
+<br><br>
+        </div>
+        <div class="menu">
+
+             <!-- メニューのトップラベル 
+            <div class="NenuTopLabel"> ~ NENU ~ </div>-->
+            <br>
+
+            <div class="SwAndDr">
+                <!-- スイーツメニュー -->
+                <div class="Character">
+                    <div id="Characterlist"></div>
+                </div>
+                <!-- ドリンクメニュー -->
+                <div class="Drinks">
+                    <img src="" alt="リボンラベル" class="RibbonLabelDrinks" id="previewDrinksRibbonLabel">
+                    <div id="Drinkslist"></div>
+                </div>
+            </div>
+
+            <div class="FoAndGd">
+             <!-- フードメニュー -->
+                <div class="Foods">
+                    <img src="" alt="リボンラベル" class="RibbonLabelFoods" id="previewFoodsRibbonLabel">
+                    <div id="Foodslist"></div>
+                </div>
+
+                 <!-- グッズメニュー -->
+                <div class="Goods">
+                    <img src="" alt="リボンラベル" class="RibbonLabelGoods" id="previewGoodsRibbonLabel">
+                    <div id="Goodslist"></div>
+                </div>
+
+                
+                        </div>
+
+
+        </div>
+    </div>
+</body>
+
+</html>

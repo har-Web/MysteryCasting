@@ -1,0 +1,11 @@
+input[type="button"]{
+    padding: 8px 16px;
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+button[type="button"]{
+    padding: 8px 16px;
+    border-radius: 50px;
+    cursor: pointer;
+}

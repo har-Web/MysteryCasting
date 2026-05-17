@@ -1,0 +1,6 @@
+.previewTitleLogo img {
+    width: 400px;
+    aspect-ratio: 2.66/1;
+    object-fit: cover;
+    border-radius: 10px;
+}
